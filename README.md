@@ -79,7 +79,7 @@ Obtained shell access through the vulnerable application, identified exposed cre
 
 ## Project Report
 
-[View Complete Kioptrix Penetration Testing Report (PDF)](Kioptrix 1,2,3.pdf)
+[View Complete Kioptrix Penetration Testing Report (PDF)](kioptrix 1,2,3.pdf)
 
 ## Disclaimer
 
